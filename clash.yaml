@@ -1,30 +1,147 @@
 # Clash 配置文件 (严格格式自动生成)
-# 生成时间: Tue, 22 Dec 2026 05:17:49 GMT
+# 生成时间: Tue, 22 Dec 2026 15:30:13 GMT
 # 源订阅: roosterkid/openproxylist
 
 proxies:
-  - name: "🏳openproxylist.com vless-"
-    type: vless
-    server: 94.183.234.245
-    port: 443
-    uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
-    flow: xtls-rprx-vision
-    tls: true
-    servername: www.bing.com
-    network: tcp
-    reality-opts:
-      public-key: tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc
-      short-id: 7f1e29593aa94ad1
+  - name: "🇩🇪openproxylist.com ss-DE"
+    type: ss
+    server: 151.242.31.108
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
 
-  - name: "🇭🇰openproxylist.com vless-HK"
-    type: vless
-    server: 156.245.236.104
-    port: 59317
-    uuid: adac6223-170c-4f1c-8f52-88e5b4020673
-    tls: false
-    servername: 156.245.236.104
-    network: ws
-    ws-path: /adac6223
+  - name: "🇬🇧openproxylist.com vmess-GB"
+    type: vmess
+    server: 87.82.61.87
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    servername: xmfhlpy.com
+
+  - name: "🇺🇸openproxylist.com vmess-US"
+    type: vmess
+    server: 185.230.230.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+
+  - name: "🇺🇸openproxylist.com ss-US"
+    type: ss
+    server: 38.99.82.25
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+
+  - name: "🇺🇸openproxylist.com vmess-US-2"
+    type: vmess
+    server: 45.43.206.107
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+
+  - name: "🇺🇸openproxylist.com vmess-US-3"
+    type: vmess
+    server: 176.116.34.6
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+
+  - name: "🇺🇸openproxylist.com ss-US-2"
+    type: ss
+    server: 76.9.109.36
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+
+  - name: "🇺🇦openproxylist.com trojan-UA"
+    type: trojan
+    server: 152.175.12.244
+    port: 55619
+    password: e9f9014a-5c7e-4110-92bf-3823df3d1398
+    udp: true
+    tls: true
+    sni: www.biliimg.com
+    skip-cert-verify: true
+    network: tcp
+
+  - name: "🇵🇱openproxylist.com trojan-PL"
+    type: trojan
+    server: 152.175.12.244
+    port: 55619
+    password: 9a08e96f-d240-4464-aa11-9303fe9af3bf
+    udp: true
+    tls: true
+    sni: www.biliimg.com
+    skip-cert-verify: true
+    network: tcp
+
+  - name: "🏳openproxylist.com trojan-"
+    type: trojan
+    server: 152.175.12.244
+    port: 55619
+    password: eadc39f6-48cf-4f35-b786-7d8606bb01a8
+    udp: true
+    tls: true
+    sni: www.biliimg.com
+    skip-cert-verify: true
+    network: tcp
+
+  - name: "🇮🇳openproxylist.com trojan-IN"
+    type: trojan
+    server: 152.175.12.244
+    port: 55619
+    password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
+    udp: true
+    tls: true
+    sni: www.biliimg.com
+    skip-cert-verify: true
+    network: tcp
+
+  - name: "🇫🇷openproxylist.com trojan-FR"
+    type: trojan
+    server: 152.175.12.244
+    port: 55619
+    password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
+    udp: true
+    tls: true
+    sni: www.biliimg.com
+    skip-cert-verify: true
+    network: tcp
+
+  - name: "🇩🇪openproxylist.com vmess-DE"
+    type: vmess
+    server: 151.242.31.134
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+
+  - name: "🇦🇹openproxylist.com vmess-AT"
+    type: vmess
+    server: 82.110.60.26
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
 
   - name: "🇨🇦openproxylist.com vmess-CA"
     type: vmess
@@ -37,7 +154,7 @@ proxies:
     network: tcp
     servername: xmfhlpy.com
 
-  - name: "🏳openproxylist.com vmess-"
+  - name: "🇮🇹openproxylist.com vmess-IT"
     type: vmess
     server: 185.164.175.133
     port: 11371
@@ -48,7 +165,7 @@ proxies:
     network: tcp
     servername: xmfhlpy.com
 
-  - name: "🏳openproxylist.com vmess--2"
+  - name: "🇩🇪openproxylist.com vmess-DE-2"
     type: vmess
     server: 64.204.147.249
     port: 11371
@@ -59,60 +176,9 @@ proxies:
     network: tcp
     servername: xmfhlpy.com
 
-  - name: "🇺🇸openproxylist.com vmess-US"
+  - name: "🇩🇪openproxylist.com vmess-DE-3"
     type: vmess
-    server: 45.43.192.35
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-
-  - name: "🇺🇸openproxylist.com vmess-US-2"
-    type: vmess
-    server: 45.43.206.98
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-
-  - name: "🇺🇸openproxylist.com vmess-US-3"
-    type: vmess
-    server: 45.43.206.26
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-
-  - name: "🇺🇸openproxylist.com vmess-US-4"
-    type: vmess
-    server: 172.252.128.8
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-
-  - name: "🏳openproxylist.com vmess--3"
-    type: vmess
-    server: 45.43.192.6
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    servername: xmfhlpy.com
-
-  - name: "🇺🇸openproxylist.com vmess-US-5"
-    type: vmess
-    server: 173.232.182.71
+    server: 64.204.147.17
     port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
@@ -121,109 +187,7 @@ proxies:
     network: tcp
     servername: xmfhlpy.com
 
-  - name: "🏳openproxylist.com vmess--4"
-    type: vmess
-    server: 172.111.130.15
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    servername: xmfhlpy.com
-
-  - name: "🇮🇹openproxylist.com vmess-IT"
-    type: vmess
-    server: 185.164.175.69
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-
-  - name: "🇭🇺openproxylist.com vmess-HU"
-    type: vmess
-    server: 87.229.35.17
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-
-  - name: "🇬🇧openproxylist.com vmess-GB"
-    type: vmess
-    server: 87.82.61.35
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-
-  - name: "🇬🇧openproxylist.com vmess-GB-2"
-    type: vmess
-    server: 87.82.61.78
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-
-  - name: "🇫🇷openproxylist.com vmess-FR"
-    type: vmess
-    server: 178.93.91.17
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-
-  - name: "🇩🇪openproxylist.com vmess-DE"
-    type: vmess
-    server: 64.204.147.15
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    servername: xmfhlpy.com
-
-  - name: "🏳openproxylist.com vmess--5"
-    type: vmess
-    server: 178.83.209.141
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-
-  - name: "🇦🇹openproxylist.com vmess-AT"
-    type: vmess
-    server: 82.110.60.105
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-
-  - name: "🇺🇸openproxylist.com vmess-US-6"
-    type: vmess
-    server: 188.221.171.17
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-
-  - name: "🏳openproxylist.com ss-"
+  - name: "🇲🇽openproxylist.com ss-MX"
     type: ss
     server: 151.242.20.27
     port: 19999
@@ -231,7 +195,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇬🇧openproxylist.com vmess-GB-3"
+  - name: "🇬🇧openproxylist.com vmess-GB-2"
     type: vmess
     server: 185.122.130.24
     port: 11371
@@ -250,20 +214,9 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇩🇪openproxylist.com vmess-DE-2"
-    type: vmess
-    server: 151.242.31.87
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    servername: xmfhlpy.com
-
-  - name: "🇨🇭openproxylist.com ss-CH"
+  - name: "🇩🇪openproxylist.com ss-DE-2"
     type: ss
-    server: 134.195.199.25
+    server: 151.242.31.90
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -277,28 +230,15 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇬🇧openproxylist.com vmess-GB-4"
-    type: vmess
-    server: 185.122.130.15
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    servername: xmfhlpy.com
+  - name: "🇬🇧openproxylist.com ss-GB"
+    type: ss
+    server: 185.122.130.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
 
-  - name: "🇪🇸openproxylist.com vmess-ES"
-    type: vmess
-    server: 151.247.78.6
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-
-  - name: "🇩🇪openproxylist.com vmess-DE-3"
+  - name: "🇩🇪openproxylist.com vmess-DE-4"
     type: vmess
     server: 151.242.31.179
     port: 1270
@@ -307,33 +247,11 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
+    servername: xmfhlpy.com
 
-  - name: "🇫🇮openproxylist.com vless-FI"
-    type: vless
-    server: 94.183.234.245
-    port: 443
-    uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
-    flow: xtls-rprx-vision
-    tls: true
-    servername: www.bing.com
-    network: tcp
-    reality-opts:
-      public-key: tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc
-      short-id: 7f1e29593aa94ad1
-
-  - name: "🇺🇸openproxylist.com vmess-US-7"
+  - name: "🇺🇸openproxylist.com vmess-US-4"
     type: vmess
-    server: 82.110.49.15
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-
-  - name: "🇸🇬openproxylist.com vmess-SG"
-    type: vmess
-    server: 151.247.107.35
+    server: 82.110.49.17
     port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
@@ -353,16 +271,13 @@ proxies:
     network: tcp
     servername: xmfhlpy.com
 
-  - name: "🇩🇪openproxylist.com vmess-DE-4"
-    type: vmess
-    server: 151.242.31.17
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    servername: xmfhlpy.com
+  - name: "🏳openproxylist.com ss-"
+    type: ss
+    server: 151.242.31.18
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
 
   - name: "🇨🇦openproxylist.com ss-CA"
     type: ss
@@ -372,15 +287,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇦🇺openproxylist.com ss-AU"
-    type: ss
-    server: 158.173.18.9
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-
-  - name: "🇩🇪openproxylist.com ss-DE"
+  - name: "🇩🇪openproxylist.com ss-DE-3"
     type: ss
     server: 82.153.62.54
     port: 19999
@@ -388,7 +295,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇩🇪openproxylist.com vmess-DE-5"
+  - name: "🏳openproxylist.com vmess-"
     type: vmess
     server: 151.242.31.53
     port: 1270
@@ -407,18 +314,15 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇮🇹openproxylist.com vmess-IT-2"
-    type: vmess
-    server: 202.50.253.141
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-    servername: xmfhlpy.com
+  - name: "🇮🇹openproxylist.com ss-IT"
+    type: ss
+    server: 202.50.253.137
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
 
-  - name: "🇩🇪openproxylist.com ss-DE-2"
+  - name: "🇩🇪openproxylist.com ss-DE-4"
     type: ss
     server: 64.204.147.135
     port: 19999
@@ -426,7 +330,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🏳openproxylist.com ss--2"
+  - name: "🇺🇸openproxylist.com ss-US-3"
     type: ss
     server: 76.9.109.81
     port: 19999
@@ -434,7 +338,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇩🇪openproxylist.com ss-DE-3"
+  - name: "🇩🇪openproxylist.com ss-DE-5"
     type: ss
     server: 64.204.147.180
     port: 19999
@@ -442,7 +346,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇺🇸openproxylist.com vmess-US-8"
+  - name: "🇺🇸openproxylist.com vmess-US-5"
     type: vmess
     server: 40.27.216.35
     port: 1270
@@ -453,7 +357,17 @@ proxies:
     network: tcp
     servername: xmfhlpy.com
 
-  - name: "🇲🇽openproxylist.com ss-MX"
+  - name: "🇺🇸openproxylist.com vmess-US-6"
+    type: vmess
+    server: 173.232.182.44
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+
+  - name: "🇲🇽openproxylist.com ss-MX-2"
     type: ss
     server: 151.242.20.9
     port: 19999
@@ -461,7 +375,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇩🇪openproxylist.com ss-DE-4"
+  - name: "🇩🇪openproxylist.com ss-DE-6"
     type: ss
     server: 64.204.147.81
     port: 19999
@@ -469,7 +383,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇩🇪openproxylist.com ss-DE-5"
+  - name: "🇩🇪openproxylist.com ss-DE-7"
     type: ss
     server: 151.242.31.81
     port: 19999
@@ -477,38 +391,17 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇪🇸openproxylist.com ss-ES"
+  - name: "🇺🇸openproxylist.com ss-US-4"
     type: ss
-    server: 93.177.115.72
+    server: 40.27.216.63
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇺🇸openproxylist.com vless-US"
-    type: vless
-    server: 40.27.216.61
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    network: tcp
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-
-  - name: "🇨🇭openproxylist.com ss-CH-2"
-    type: ss
-    server: 82.153.233.9
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-
-  - name: "🇩🇪openproxylist.com vmess-DE-6"
+  - name: "🇩🇪openproxylist.com vmess-DE-5"
     type: vmess
-    server: 151.242.31.96
+    server: 64.204.147.42
     port: 11371
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
@@ -516,7 +409,15 @@ proxies:
     tls: true
     network: tcp
 
-  - name: "🇩🇪openproxylist.com ss-DE-6"
+  - name: "🇨🇭openproxylist.com ss-CH"
+    type: ss
+    server: 82.153.233.9
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+
+  - name: "🇩🇪openproxylist.com ss-DE-8"
     type: ss
     server: 82.153.62.18
     port: 19999
@@ -524,7 +425,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇧🇪openproxylist.com vmess-BE"
+  - name: "🏳openproxylist.com vmess--2"
     type: vmess
     server: 188.191.111.58
     port: 1270
@@ -533,8 +434,9 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
+    servername: xmfhlpy.com
 
-  - name: "🇩🇪openproxylist.com vmess-DE-7"
+  - name: "🇩🇪openproxylist.com vmess-DE-6"
     type: vmess
     server: 64.204.147.197
     port: 1270
@@ -556,7 +458,7 @@ proxies:
     network: tcp
     servername: xmfhlpy.com
 
-  - name: "🇺🇸openproxylist.com vmess-US-9"
+  - name: "🇺🇸openproxylist.com vmess-US-7"
     type: vmess
     server: 173.232.182.114
     port: 11371
@@ -565,9 +467,8 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
-    servername: xmfhlpy.com
 
-  - name: "🇩🇪openproxylist.com ss-DE-7"
+  - name: "🇩🇪openproxylist.com ss-DE-9"
     type: ss
     server: 151.242.31.117
     port: 19999
@@ -575,15 +476,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇩🇪openproxylist.com ss-DE-8"
-    type: ss
-    server: 64.204.147.234
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-
-  - name: "🇪🇸openproxylist.com ss-ES-2"
+  - name: "🇪🇸openproxylist.com ss-ES"
     type: ss
     server: 93.177.115.99
     port: 19999
@@ -591,25 +484,19 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇪🇸openproxylist.com ss-ES-3"
-    type: ss
-    server: 151.247.78.45
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
+  - name: "🇪🇸openproxylist.com vmess-ES"
+    type: vmess
+    server: 151.247.78.42
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
 
-  - name: "🇨🇭openproxylist.com ss-CH-3"
+  - name: "🇨🇭openproxylist.com ss-CH-2"
     type: ss
     server: 82.153.233.63
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-
-  - name: "🇩🇪openproxylist.com ss-DE-9"
-    type: ss
-    server: 64.204.147.189
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -623,7 +510,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇬🇧openproxylist.com vmess-GB-5"
+  - name: "🏳openproxylist.com vmess--3"
     type: vmess
     server: 176.126.194.8
     port: 1270
@@ -634,7 +521,7 @@ proxies:
     network: tcp
     servername: xmfhlpy.com
 
-  - name: "🏳openproxylist.com ss--3"
+  - name: "🇪🇸openproxylist.com ss-ES-2"
     type: ss
     server: 93.177.115.63
     port: 19999
@@ -642,7 +529,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇨🇭openproxylist.com ss-CH-4"
+  - name: "🇨🇭openproxylist.com ss-CH-3"
     type: ss
     server: 186.190.215.25
     port: 19999
@@ -658,7 +545,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇺🇸openproxylist.com vmess-US-10"
+  - name: "🏳openproxylist.com vmess--4"
     type: vmess
     server: 76.9.109.8
     port: 1270
@@ -667,8 +554,19 @@ proxies:
     cipher: auto
     tls: true
     network: tcp
+    servername: xmfhlpy.com
 
-  - name: "🇳🇿openproxylist.com ss-NZ"
+  - name: "🇺🇸openproxylist.com vmess-US-8"
+    type: vmess
+    server: 76.9.109.42
+    port: 11371
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+
+  - name: "🏳openproxylist.com ss--2"
     type: ss
     server: 151.241.36.9
     port: 19999
@@ -676,7 +574,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇬🇧openproxylist.com ss-GB"
+  - name: "🇬🇧openproxylist.com ss-GB-2"
     type: ss
     server: 185.122.130.9
     port: 19999
@@ -684,36 +582,13 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🏳openproxylist.com ss--4"
+  - name: "🇩🇪openproxylist.com ss-DE-10"
     type: ss
     server: 151.242.31.126
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-
-  - name: "🇨🇦openproxylist.com vless-CA"
-    type: vless
-    server: 178.93.212.106
-    port: 52014
-    uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    flow: xtls-rprx-vision
-    tls: true
-    servername: cloudflare.com
-    network: tcp
-    reality-opts:
-      public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-      short-id: d4b7e8c1a9f2b3e5
-
-  - name: "🇩🇪openproxylist.com vmess-DE-8"
-    type: vmess
-    server: 151.242.31.188
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
 
   - name: "🇸🇪openproxylist.com ss-SE-3"
     type: ss
@@ -723,18 +598,17 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇩🇪openproxylist.com vmess-DE-9"
+  - name: "🇩🇪openproxylist.com vmess-DE-7"
     type: vmess
-    server: 151.242.31.141
-    port: 11371
+    server: 151.242.31.143
+    port: 1270
     uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     alterId: 0
     cipher: auto
     tls: true
     network: tcp
-    servername: xmfhlpy.com
 
-  - name: "🇨🇭openproxylist.com ss-CH-5"
+  - name: "🇨🇭openproxylist.com ss-CH-4"
     type: ss
     server: 178.94.213.18
     port: 19999
@@ -750,7 +624,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇨🇭openproxylist.com ss-CH-6"
+  - name: "🇨🇭openproxylist.com ss-CH-5"
     type: ss
     server: 82.153.233.81
     port: 19999
@@ -758,7 +632,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇳🇱openproxylist.com ss-NL"
+  - name: "🏳openproxylist.com ss--3"
     type: ss
     server: 217.217.212.36
     port: 19999
@@ -766,7 +640,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇮🇹openproxylist.com ss-IT"
+  - name: "🇮🇹openproxylist.com ss-IT-2"
     type: ss
     server: 202.50.253.135
     port: 2999
@@ -774,7 +648,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇬🇧openproxylist.com ss-GB-2"
+  - name: "🇬🇧openproxylist.com ss-GB-3"
     type: ss
     server: 158.173.134.9
     port: 19999
@@ -782,7 +656,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🏳openproxylist.com ss--5"
+  - name: "🇫🇷openproxylist.com ss-FR"
     type: ss
     server: 167.17.64.87
     port: 19999
@@ -790,7 +664,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇨🇭openproxylist.com ss-CH-7"
+  - name: "🏳openproxylist.com ss--4"
     type: ss
     server: 186.190.215.171
     port: 19999
@@ -806,7 +680,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🏳openproxylist.com ss--6"
+  - name: "🇫🇷openproxylist.com ss-FR-2"
     type: ss
     server: 178.92.58.36
     port: 19999
@@ -822,7 +696,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇸🇬openproxylist.com vmess-SG-2"
+  - name: "🇸🇬openproxylist.com vmess-SG"
     type: vmess
     server: 158.173.142.208
     port: 1270
@@ -841,7 +715,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇬🇧openproxylist.com ss-GB-3"
+  - name: "🇬🇧openproxylist.com ss-GB-4"
     type: ss
     server: 172.99.190.13
     port: 19999
@@ -849,7 +723,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇬🇧openproxylist.com ss-GB-4"
+  - name: "🇬🇧openproxylist.com ss-GB-5"
     type: ss
     server: 149.7.16.30
     port: 19999
@@ -857,7 +731,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇪🇸openproxylist.com ss-ES-4"
+  - name: "🇪🇸openproxylist.com ss-ES-3"
     type: ss
     server: 93.177.115.45
     port: 19999
@@ -865,13 +739,23 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇪🇸openproxylist.com ss-ES-5"
+  - name: "🇪🇸openproxylist.com ss-ES-4"
     type: ss
     server: 93.177.115.18
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
+
+  - name: "🇩🇪openproxylist.com vmess-DE-8"
+    type: vmess
+    server: 82.153.62.162
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
 
   - name: "🇨🇦openproxylist.com vmess-CA-2"
     type: vmess
@@ -892,7 +776,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇬🇧openproxylist.com ss-GB-5"
+  - name: "🇬🇧openproxylist.com ss-GB-6"
     type: ss
     server: 172.99.190.149
     port: 19999
@@ -900,7 +784,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇫🇷openproxylist.com ss-FR"
+  - name: "🇫🇷openproxylist.com ss-FR-3"
     type: ss
     server: 38.109.228.162
     port: 19999
@@ -919,27 +803,7 @@ proxies:
     network: tcp
     servername: xmfhlpy.com
 
-  - name: "🇧🇪openproxylist.com vmess-BE-2"
-    type: vmess
-    server: 82.152.192.94
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-
-  - name: "🇺🇸openproxylist.com vmess-US-11"
-    type: vmess
-    server: 76.9.109.51
-    port: 11371
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-
-  - name: "🇮🇸openproxylist.com ss-IS"
+  - name: "🏳openproxylist.com ss--5"
     type: ss
     server: 158.173.199.9
     port: 19999
@@ -947,7 +811,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇬🇧openproxylist.com ss-GB-6"
+  - name: "🏳openproxylist.com ss--6"
     type: ss
     server: 149.7.16.66
     port: 19999
@@ -955,7 +819,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🏳openproxylist.com ss--7"
+  - name: "🇫🇷openproxylist.com ss-FR-4"
     type: ss
     server: 38.109.228.144
     port: 19999
@@ -963,7 +827,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇫🇷openproxylist.com ss-FR-2"
+  - name: "🇫🇷openproxylist.com ss-FR-5"
     type: ss
     server: 38.109.228.210
     port: 19999
@@ -971,7 +835,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇨🇦openproxylist.com ss-CA-5"
+  - name: "🏳openproxylist.com ss--7"
     type: ss
     server: 178.93.212.198
     port: 19999
@@ -979,7 +843,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇨🇭openproxylist.com ss-CH-8"
+  - name: "🇨🇭openproxylist.com ss-CH-6"
     type: ss
     server: 186.190.215.60
     port: 19999
@@ -987,7 +851,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇨🇭openproxylist.com ss-CH-9"
+  - name: "🇨🇭openproxylist.com ss-CH-7"
     type: ss
     server: 186.190.215.177
     port: 19999
@@ -995,7 +859,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇮🇹openproxylist.com ss-IT-2"
+  - name: "🇮🇹openproxylist.com ss-IT-3"
     type: ss
     server: 202.50.253.101
     port: 19999
@@ -1003,7 +867,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇨🇦openproxylist.com ss-CA-6"
+  - name: "🏳openproxylist.com ss--8"
     type: ss
     server: 178.93.212.117
     port: 19999
@@ -1011,7 +875,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇮🇹openproxylist.com ss-IT-3"
+  - name: "🇮🇹openproxylist.com ss-IT-4"
     type: ss
     server: 202.50.253.119
     port: 19999
@@ -1019,7 +883,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇨🇦openproxylist.com ss-CA-7"
+  - name: "🇨🇦openproxylist.com ss-CA-5"
     type: ss
     server: 178.93.212.72
     port: 19999
@@ -1035,7 +899,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇳🇱openproxylist.com ss-NL-2"
+  - name: "🇳🇱openproxylist.com ss-NL"
     type: ss
     server: 89.222.112.197
     port: 19999
@@ -1043,7 +907,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇪🇸openproxylist.com ss-ES-6"
+  - name: "🇪🇸openproxylist.com ss-ES-5"
     type: ss
     server: 93.177.115.81
     port: 19999
@@ -1051,7 +915,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇩🇪openproxylist.com vmess-DE-10"
+  - name: "🇩🇪openproxylist.com vmess-DE-9"
     type: vmess
     server: 151.242.31.159
     port: 11371
@@ -1061,17 +925,7 @@ proxies:
     tls: true
     network: tcp
 
-  - name: "🇫🇮openproxylist.com vmess-FI"
-    type: vmess
-    server: 107.149.35.17
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-
-  - name: "🇨🇭openproxylist.com ss-CH-10"
+  - name: "🇨🇭openproxylist.com ss-CH-8"
     type: ss
     server: 79.127.184.118
     port: 19999
@@ -1079,15 +933,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇧🇪openproxylist.com ss-BE"
-    type: ss
-    server: 188.191.111.29
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-
-  - name: "🏳openproxylist.com ss--8"
+  - name: "🇬🇧openproxylist.com ss-GB-7"
     type: ss
     server: 172.99.190.64
     port: 19999
@@ -1095,7 +941,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇬🇧openproxylist.com ss-GB-7"
+  - name: "🇬🇧openproxylist.com ss-GB-8"
     type: ss
     server: 38.114.120.191
     port: 19999
@@ -1103,7 +949,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇪🇸openproxylist.com ss-ES-7"
+  - name: "🇪🇸openproxylist.com ss-ES-6"
     type: ss
     server: 93.177.115.9
     port: 19999
@@ -1111,7 +957,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇨🇭openproxylist.com ss-CH-11"
+  - name: "🇨🇭openproxylist.com ss-CH-9"
     type: ss
     server: 23.166.88.65
     port: 19999
@@ -1119,7 +965,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇨🇭openproxylist.com ss-CH-12"
+  - name: "🇨🇭openproxylist.com ss-CH-10"
     type: ss
     server: 23.166.88.63
     port: 19999
@@ -1127,7 +973,7 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇨🇭openproxylist.com ss-CH-13"
+  - name: "🇨🇭openproxylist.com ss-CH-11"
     type: ss
     server: 23.166.88.147
     port: 19999
@@ -1135,7 +981,15 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇮🇸openproxylist.com ss-IS-2"
+  - name: "🇺🇸openproxylist.com ss-US-5"
+    type: ss
+    server: 169.197.141.74
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+
+  - name: "🇮🇸openproxylist.com ss-IS"
     type: ss
     server: 45.133.192.254
     port: 19999
@@ -1151,35 +1005,13 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇮🇪openproxylist.com vmess-IE"
-    type: vmess
-    server: 151.245.149.17
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-
-  - name: "🇲🇾openproxylist.com ss-MY"
+  - name: "🏳openproxylist.com ss--9"
     type: ss
     server: 152.233.3.33
     port: 19999
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
-
-  - name: "🇹🇭openproxylist.com vless-TH"
-    type: vless
-    server: aisplay.ais.co.th
-    port: 80
-    uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
-    tls: false
-    servername: aisplay.ais.co.th
-    network: ws
-    ws-path: /put
-    ws-headers:
-      Host: ds6fb3q8fg3nh.cloudfront.net
 
   - name: "🇨🇿openproxylist.com ss-CZ"
     type: ss
@@ -1205,16 +1037,6 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇧🇬openproxylist.com vmess-BG"
-    type: vmess
-    server: 82.22.99.8
-    port: 1270
-    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    alterId: 0
-    cipher: auto
-    tls: true
-    network: tcp
-
   - name: "🇭🇰openproxylist.com ss-HK"
     type: ss
     server: 151.247.44.9
@@ -1230,6 +1052,17 @@ proxies:
     cipher: aes-256-gcm
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
+
+  - name: "🇺🇸openproxylist.com vmess-US-9"
+    type: vmess
+    server: 188.208.51.17
+    port: 1270
+    uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    alterId: 0
+    cipher: auto
+    tls: true
+    network: tcp
+    servername: xmfhlpy.com
 
   - name: "🇸🇪openproxylist.com ss-SE-4"
     type: ss
@@ -1247,37 +1080,19 @@ proxies:
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
-  - name: "🇦🇺openproxylist.com ss-AU-2"
-    type: ss
-    server: 158.173.18.209
-    port: 19999
-    cipher: aes-256-gcm
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    udp: true
-
   - name: "🇸🇬openproxylist.com vless-SG"
     type: vless
-    server: 66.90.116.135
+    server: 104.19.0.1
     port: 443
-    uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
-    flow: xtls-rprx-vision
+    uuid: 54b0b6d1-c378-47ae-b4f7-b1755bd6c63a
     tls: true
-    servername: www.apple.com
-    network: tcp
-    reality-opts:
-      public-key: lRT7oW-CFYOSZ6xr-e3vF4eMb1ieDO05vTpO0CA18wI
-      short-id: 3694f3a8e358a29d
+    servername: orc.a56.me
+    network: ws
+    ws-path: /cdnws
+    ws-headers:
+      Host: orc.a56.me
 
-  - name: "🇫🇮openproxylist.com vless-FI-2"
-    type: vless
-    server: 187.55.160.9
-    port: 443
-    uuid: 25b55b5a-e100-4b46-a77d-7ce4af6fb721
-    tls: true
-    servername: alder-fen.cdn.cachefleet.com
-    network: grpc
-
-  - name: "🇬🇧openproxylist.com ss-GB-8"
+  - name: "🇬🇧openproxylist.com ss-GB-9"
     type: ss
     server: 66.163.117.245
     port: 443
@@ -1293,7 +1108,7 @@ proxies:
     password: 123456
     udp: true
 
-  - name: "🏳openproxylist.com ss--9"
+  - name: "🇯🇵openproxylist.com ss-JP-2"
     type: ss
     server: 8.209.245.25
     port: 5555
@@ -1301,7 +1116,7 @@ proxies:
     password: 123456
     udp: true
 
-  - name: "🇯🇵openproxylist.com ss-JP-2"
+  - name: "🇯🇵openproxylist.com ss-JP-3"
     type: ss
     server: 8.216.16.102
     port: 5555
@@ -1309,7 +1124,7 @@ proxies:
     password: 123456
     udp: true
 
-  - name: "🇯🇵openproxylist.com ss-JP-3"
+  - name: "🇯🇵openproxylist.com ss-JP-4"
     type: ss
     server: 8.216.9.151
     port: 5555
@@ -1317,7 +1132,7 @@ proxies:
     password: 123456
     udp: true
 
-  - name: "🇯🇵openproxylist.com ss-JP-4"
+  - name: "🇯🇵openproxylist.com ss-JP-5"
     type: ss
     server: 8.216.18.167
     port: 5555
@@ -1325,7 +1140,7 @@ proxies:
     password: 123456
     udp: true
 
-  - name: "🇯🇵openproxylist.com ss-JP-5"
+  - name: "🇯🇵openproxylist.com ss-JP-6"
     type: ss
     server: 8.216.14.14
     port: 5555
@@ -1333,7 +1148,7 @@ proxies:
     password: 123456
     udp: true
 
-  - name: "🇯🇵openproxylist.com ss-JP-6"
+  - name: "🇯🇵openproxylist.com ss-JP-7"
     type: ss
     server: 8.216.17.52
     port: 5555
@@ -1341,11 +1156,155 @@ proxies:
     password: 123456
     udp: true
 
-  - name: "🇯🇵openproxylist.com ss-JP-7"
+  - name: "🇯🇵openproxylist.com ss-JP-8"
     type: ss
     server: 8.216.9.154
     port: 5555
     cipher: aes-256-gcm
     password: 123456
+    udp: true
+
+  - name: "🇯🇵openproxylist.com ss-JP-9"
+    type: ss
+    server: 8.216.18.189
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+
+  - name: "🇯🇵openproxylist.com ss-JP-10"
+    type: ss
+    server: 8.216.9.42
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+
+  - name: "🇯🇵openproxylist.com ss-JP-11"
+    type: ss
+    server: 8.216.15.30
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+
+  - name: "🇯🇵openproxylist.com ss-JP-12"
+    type: ss
+    server: 8.216.6.19
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+
+  - name: "🇯🇵openproxylist.com ss-JP-13"
+    type: ss
+    server: 8.216.18.170
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+
+  - name: "🇯🇵openproxylist.com ss-JP-14"
+    type: ss
+    server: 8.211.130.59
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+
+  - name: "🇯🇵openproxylist.com ss-JP-15"
+    type: ss
+    server: 8.216.6.223
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+
+  - name: "🇯🇵openproxylist.com ss-JP-16"
+    type: ss
+    server: 47.74.17.125
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+
+  - name: "🇯🇵openproxylist.com ss-JP-17"
+    type: ss
+    server: 8.216.9.217
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+
+  - name: "🇯🇵openproxylist.com ss-JP-18"
+    type: ss
+    server: 8.216.14.94
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+
+  - name: "🇯🇵openproxylist.com ss-JP-19"
+    type: ss
+    server: 8.216.7.10
+    port: 6666
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+
+  - name: "🇯🇵openproxylist.com ss-JP-20"
+    type: ss
+    server: 47.74.18.249
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+
+  - name: "🏳openproxylist.com ss--10"
+    type: ss
+    server: 8.209.249.190
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+
+  - name: "🇯🇵openproxylist.com ss-JP-21"
+    type: ss
+    server: 8.209.221.90
+    port: 5555
+    cipher: aes-256-gcm
+    password: 123456
+    udp: true
+
+  - name: "🇭🇰openproxylist.com ss-HK-2"
+    type: ss
+    server: 47.242.116.137
+    port: 10612
+    cipher: aes-256-gcm
+    password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+    udp: true
+
+  - name: "🇮🇹openproxylist.com ss-IT-5"
+    type: ss
+    server: 57.131.27.21
+    port: 8388
+    cipher: aes-256-gcm
+    password: itzvpn@321
+    udp: true
+
+  - name: "🇮🇹openproxylist.com ss-IT-6"
+    type: ss
+    server: 202.50.253.72
+    port: 19999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    udp: true
+
+  - name: "🏳openproxylist.com ss--11"
+    type: ss
+    server: 202.50.253.36
+    port: 2999
+    cipher: aes-256-gcm
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     udp: true
 
